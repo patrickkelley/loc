@@ -538,9 +538,9 @@ dependencies = [
 
 [[package]]
 name = "tree-sitter-gosu"
-version = "0.1.4"
+version = "0.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3feefd9f5e8f4c2da4a9697b1b0d58c21a87917c1d45dfe9671b7a46a2422cb0"
+checksum = "b7048c16a950ad24ddc724442219768b29afc2a90c08990cf08e9d557dfe67d7"
 dependencies = [
  "cc",
  "tree-sitter-language",
